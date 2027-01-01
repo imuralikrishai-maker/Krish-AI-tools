@@ -1,4 +1,4 @@
-# Three tools you can run yourself
+# Krish AI tools
 
 Choose a starter below. Each ZIP contains editable code, fictional sample data and instructions for an AI coding assistant. No GitHub account or AI subscription is needed to try the demos.
 
@@ -6,19 +6,19 @@ Choose a starter below. Each ZIP contains editable code, fictional sample data a
 
 Browse three sample jobs and explore the seven-agent workflow. Live UK job search and résumé drafting require a separate Codex sign-in.
 
-**Requires Node.js 24 or 25** · [Download ZIP](https://github.com/imuralikrishai-maker/reel-20-tools/raw/refs/heads/main/downloads/ai-job-hunter.zip) · [Setup and source](https://github.com/imuralikrishai-maker/ai-job-hunter#readme)
+**Requires Node.js 24 or 25** · [Download ZIP](https://github.com/imuralikrishai-maker/Krish-AI-tools/raw/refs/heads/main/downloads/ai-job-hunter.zip) · [Setup and source](https://github.com/imuralikrishai-maker/ai-job-hunter#readme)
 
 ## Daymail
 
 Explore nine sample messages across three inboxes. Connect your own accounts or a local Ollama model only when ready.
 
-**Requires Python 3.11–3.14** · [Download ZIP](https://github.com/imuralikrishai-maker/reel-20-tools/raw/refs/heads/main/downloads/local-ai-email.zip) · [Setup and source](https://github.com/imuralikrishai-maker/local-ai-email#readme)
+**Requires Python 3.11–3.14** · [Download ZIP](https://github.com/imuralikrishai-maker/Krish-AI-tools/raw/refs/heads/main/downloads/local-ai-email.zip) · [Setup and source](https://github.com/imuralikrishai-maker/local-ai-email#readme)
 
 ## Health Tracker
 
 Explore strength charts, workout plans and nutrition entries offline. This local edition does not include hosted chat or sync.
 
-**Requires Any modern browser** · [Download ZIP](https://github.com/imuralikrishai-maker/reel-20-tools/raw/refs/heads/main/downloads/ai-health-tracker.zip) · [Setup and source](https://github.com/imuralikrishai-maker/ai-health-tracker#readme)
+**Requires Any modern browser** · [Download ZIP](https://github.com/imuralikrishai-maker/Krish-AI-tools/raw/refs/heads/main/downloads/ai-health-tracker.zip) · [Setup and source](https://github.com/imuralikrishai-maker/ai-health-tracker#readme)
 
 ## Set up with AI
 
